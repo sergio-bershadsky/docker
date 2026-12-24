@@ -4,7 +4,7 @@
 >
 > Image: [`ghcr.io/sergio-bershadsky/odoo`](https://github.com/sergio-bershadsky/docker/pkgs/container/odoo)
 >
-> Updated: 2026-12-23
+> Updated: 2026-12-24
 
 ## 17.0
 
@@ -30,6 +30,7 @@
 ## 18.0
 
 - `18.0` *(rolling — latest build)*
+- `18.0-20261223`
 - `18.0-20261215`
 - `18.0-20261203`
 - `18.0-20261124`
@@ -58,6 +59,7 @@
 ## 19.0
 
 - `19.0` *(rolling — latest build)*
+- `19.0-20261223`
 - `19.0-20261215`
 - `19.0-20261203`
 - `19.0-20261123`
